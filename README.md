@@ -21,9 +21,4 @@ The program does the following:
 SAR images have *speckle*, a grainy noise that comes from the radar imaging process and not from the ground. Speckle is different in every acquisition, but the ground (a forest in summer) barely changes between dates 6 days apart. Averaging N scenes will reduce the noise by about $\sqrt{N}$.
 
 You will need to create a .env file in the same directory as this script with the following variables: 
-CDSE_CLIENT_ID
-CDSE_CLIENT_SECRET
-OPENTOPO_API_KEY
-
-CDSE_USERNAME
-CDSE_PASSWORD
+CDSE_CLIENT_ID, CDSE_CLIENT_SECRET, OPENTOPO_API_KEY, CDSE_USERNAME, CDSE_PASSWORD
